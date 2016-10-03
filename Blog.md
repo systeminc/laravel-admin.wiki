@@ -24,13 +24,13 @@ SLA::blog()->posts()->create([
 ]);
 ```
 
-All comments for single post
+Get all comments for single post
 
-`SLA::blog()->posts()->find($post_id)->comments` while return you a relationship `hasMany`.
+`SLA::blog()->posts()->find($post_id)->comments`return you a relationship `hasMany`.
 
 Category for single post
 
-`SLA::blog()->posts()->find($post_id)->categories` while return you a relationship `belongsTo`.
+`SLA::blog()->posts()->find($post_id)->categories` return you a relationship `belongsTo`.
 
 
 # Comments
@@ -39,7 +39,7 @@ Category for single post
 
 Get post for single comment
 
-`SLA::blog()->comments()->find($comment_id)->article` while return you a relationship `belongsTo`.
+`SLA::blog()->comments()->find($comment_id)->article` return you a relationship `belongsTo`.
 
 Write comment to post
 
