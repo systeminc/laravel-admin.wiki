@@ -26,7 +26,7 @@ SLA::blog()->posts()->create([
 
 Get all comments for single post
 
-`SLA::blog()->posts()->find($post_id)->comments`return you a relationship `hasMany`.
+`SLA::blog()->posts()->find($post_id)->comments` return you a relationship `hasMany`.
 
 Category for single post
 
