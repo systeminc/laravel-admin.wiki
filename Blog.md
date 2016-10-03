@@ -28,7 +28,7 @@ Get all comments for single post
 
 `SLA::blog()->posts()->find($post_id)->comments` return you a relationship `hasMany`.
 
-Category for single post
+Get Category for single post
 
 `SLA::blog()->posts()->find($post_id)->categories` return you a relationship `belongsTo`.
 
