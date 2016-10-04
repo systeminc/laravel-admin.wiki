@@ -1,4 +1,4 @@
-With our panel, your can simply manipulate with `Galleries`, just type our build in facade `SLA` instance and we set to go.
+With our panel, your can simply manipulate with `Galleries`.
 
 To reach all gallery simply type:
 
