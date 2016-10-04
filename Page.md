@@ -1,13 +1,15 @@
-You can access our package `Page` instance with `SLA::page()`.
+You could access our package `Page` instance with `SLA::page()`.
 
 i.e. `SLA::page()` we will return you appropriate `Query Builder`.
 
 
-To generate nested menu from `Pages`, that will output raw `HTML`:
+To generate nested menu from `Pages` use:
 
 `SLA::page()->menu()`
 
-This is an example how your can style your menu:
+This will generate your HTML. 
+
+This is an example how you could style your menu:
 
 ```less
 .nav-list{
@@ -22,15 +24,15 @@ This is an example how your can style your menu:
 ```
 
 
-Generate menu array from `Pages`, that output will be a array:
+Generate menu array from `Pages`, and output will be an array:
 
 `SLA::page()->tree()`
 
 # Elements
 
-Get all pages element
+Get all page elements
 
-`SLA::page()->find($page_id)->elements()` return you a relationship `hasMany`.
+`SLA::page()->find($page_id)->elements()` will return you a relationship `hasMany`.
 
 Get single element
 
