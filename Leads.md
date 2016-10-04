@@ -11,7 +11,7 @@ If you provide us with `email` and `full_name` in the request we will send a wel
 
 To set up custom message visit `leads/settings`.
 
-To start using leads, place code as you could see below as `post` method in your controller:
+To start using leads, place code, as you could see below, as `post` method in your controller:
 
 `SLA::lead()->subscribe($request->all())`
 
