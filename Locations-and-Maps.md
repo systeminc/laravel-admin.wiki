@@ -16,7 +16,7 @@ Get single location
 
 # Map
 
-Get all map
+Get all maps
 
 `SLA::maps()`
 
