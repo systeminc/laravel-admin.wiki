@@ -1,4 +1,4 @@
-With our panel, your can simply manipulate with image and files, just type our build in facade `SLA` instance.
+With our panel, your can simply manipulate with image and files.
 
 All our files are stored at `storage/app` and saved in our database by `storage_key` so we need to provide you URL to file. 
 It is tested for Local storage, but feel free to send a review on another storage driver.
