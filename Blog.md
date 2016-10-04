@@ -44,8 +44,7 @@ Get post for single comment:
 Write comment to post
 
 ```php
-SLA::blog()->comments()->create([
-    'blog_post_id', (int)
+SLA::blog()->posts('my-first-blog')->comments()->create([
     'name', (string)
     'email', (string)
     'content', (text)
