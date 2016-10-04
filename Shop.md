@@ -1,7 +1,8 @@
+You can access our package `Shop` instance with `SLA::shop()`.
 
+i.e `SLA::shop()->products()` or `SLA::shop()->categories()` or `SLA::shop()->comments()` or `SLA::shop()->orders()` we will return you appropriate `Query Builder`.
 
-i.e `SLA::shop()->products()` or `SLA::shop()->categories()` or `SLA::shop()->comments()` or `SLA::shop()->orders()` return you a `Query Builder`.
-
+You can call a method to get `Query Builder`, or you can call a property to get a `Collection`.
 
 # Products
 
