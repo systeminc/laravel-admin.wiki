@@ -1,8 +1,7 @@
-Your can access our package `Shop` instance simple typing build in `SLA` facade accelerator
 
-So simple when your type `SLA::shop()->products()` or `SLA::shop()->categories()` or `SLA::shop()->comments()` or `SLA::shop()->orders()` we while return you a `Query Builder`.
 
-If you don't send brackets at the end of the method we while returning you Collection.
+i.e `SLA::shop()->products()` or `SLA::shop()->categories()` or `SLA::shop()->comments()` or `SLA::shop()->orders()` return you a `Query Builder`.
+
 
 # Products
 
@@ -61,6 +60,9 @@ Place order:
 SLA::shop()->orders()->create([
 	'billing_name'=> 'John Doe',
 	'billing_email' => 'johndoe@example.com',
+	'billing_address' => 'Some address 12',
+	'billing_city' => 'Belgrade',
+	'billing_country' => 'Serbia',
 	'total_price' => 100,
 	'shipment_price' => 100,
 	'valid_until' => 2016-31-8,
@@ -96,4 +98,18 @@ Avaible fields:
 	'term_of_payment', (string)
 	'footnote', (text)
 	'show_shipping_address', (int)
+
+//ADD item to order
+SLA::shop()->orders()->find($order_id)->items()->create([        
+    'order_id', (int)
+    'product_id', (int)
+    'quantity', (int)
+    'discount', (int)
+    'custom_price' (int)
+]);
 ```
+Available methods:
+
+`status()` return order status
+
+`items()` return order items
