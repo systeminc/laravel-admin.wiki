@@ -4,6 +4,7 @@ You could save multiple fields at once and manipulate with them.
 This opportunity is great for a contact page and we will serialize all your data.
 
 Everything that we expect of you is an instance of `Illuminate\Http\Request`
+
 i.e. `$request->all()`.
 
 If you provide us with `email` and `full_name` in the request we will send a welcome message to the user. 
