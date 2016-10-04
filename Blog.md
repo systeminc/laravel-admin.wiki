@@ -26,11 +26,11 @@ SLA::blog()->posts()->create([
 
 Get all comments for single post:
 
-`SLA::blog()->posts()->find($post_id)->comments` return you a relationship `hasMany`.
+`SLA::blog()->posts()->find($post_id)->comments` return you a relationship `hasMany` or `SLA::blog()->posts('my-first-blog')->comments`
 
 Get Category for single post:
 
-`SLA::blog()->posts()->find($post_id)->categories` return you a relationship `belongsTo`.
+`SLA::blog()->posts()->find($post_id)->categories` return you a relationship `belongsTo` or `SLA::blog()->posts('my-first-blog')->categories`
 
 
 # Comments
