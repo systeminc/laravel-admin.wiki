@@ -1,6 +1,6 @@
-With our panel, you can manipulate with `Galleries`.
+With our panel, you could manipulate with `Galleries`.
 
-To reach all gallery type:
+To reach all gallery types:
 
 `SLA::gallery()->get()`
 
