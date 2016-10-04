@@ -1,6 +1,6 @@
-With our panel, you can manipulate with images and files.
+With our panel, you could manipulate with images and files.
 
-All our files are stored at `storage/app` and saved in our database by `storage_key` so we need to provide you URL to file. 
+All our files are stored at `storage/app` and saved in our database by `storage_key` so we need to provide you a URL to file. 
 It is tested for Local storage, but feel free to send a review on another storage driver.
 
 To generate link to a file use:
