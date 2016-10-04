@@ -1,6 +1,6 @@
-Your can access our package `Leads` instance simple typing build in `SLA` facade accelerator.
+You can access our package `Lead` instance with `SLA::lead()`.
 
-You're want to save, multiple fields once and manipulate with them your can simply "Subscribe". This opportunely is great for contact or some mail subscribe. We will serialize all your data.
+You're want to save, multiple fields at once and manipulate with them, your can "Subscribe" them. This opportunely is great for contact or some email subscribe. We will serialize all your data.
 
 Everything that we expect is an instance of `Illuminate\Http\Request` etc. `$request->all()`.
 
