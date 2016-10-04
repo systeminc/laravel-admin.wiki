@@ -1,8 +1,8 @@
-You can access our package `Blog` instance with `SLA::blog()`.
+You could access our package `Blog` instance with `SLA::blog()`.
 
 i.e. `SLA::blog()->posts()` or `SLA::blog()->categories()` or `SLA::blog()->comments()` we will return you appropriate `Query Builder`.
 
-You can call a method to get `Query Builder`, or you can call a property to get a `Collection`.
+You could call a method to get `Query Builder`, or you could call a property to get a `Collection`.
 
 # Posts
 `SLA::blog()->posts()` you get `Query Builder` so you have a basic idea how it works.
