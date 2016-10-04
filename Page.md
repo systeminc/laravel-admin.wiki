@@ -1,13 +1,13 @@
-Your can access our package `Page` instance simple typing build in `SLA` facade accelerator.
+You can access our package `Page` instance with `SLA::page()`.
 
-So simple when your type `SLA::page()` we while returning you a `Query Builder`.
+i.e. `SLA::page()` we will return you appropriate `Query Builder`.
 
 
-To generate nested menu from `Pages`, that will output raw `HTML`, simple call:
+To generate nested menu from `Pages`, that will output raw `HTML`:
 
 `SLA::page()->menu()`
 
-and this is an example how your can style your menu, we do that via `Less`
+This is an example how your can style your menu:
 
 ```less
 .nav-list{
@@ -22,7 +22,7 @@ and this is an example how your can style your menu, we do that via `Less`
 ```
 
 
-Generate array menu from `Pages`, that output will be a array, call:
+Generate menu array from `Pages`, that output will be a array:
 
 `SLA::page()->tree()`
 
