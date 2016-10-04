@@ -6,24 +6,24 @@ You can call a method to get `Query Builder`, or you can call a property to get 
 
 # Products
 
-`SLA::shop()->products()` will return you `Query Builder`, without brackets `products` return Collection.
+`SLA::shop()->products()` will return you `Query Builder`, without brackets `products` will return `Collection`.
 
-For single product `SLA::shop()->products()->find($product_id)` we provide you few methods:
+For single product `SLA::shop()->products()->find($product_id)` we are providing you few methods:
 
 Every product `belongsTo` single category on `category()` method,
 
-Every product have Gallery that `belongsTo` on method `gallery()`,
+Every product has `Gallery` which `belongsTo` on method `gallery()`,
 
-Every product have multiple comments on relatioship `hasMany` on method `comments()`
+Every product has multiple comments on relationship `hasMany` on method `comments()`,
 
-Every product can have multiple similar products on method `similar()`
+Every product has multiple similar products on method `similar()`.
 
 
 # Product categories
 
-`SLA::shop()->categories()` will return you `Query Builder`, without brackets `categories` return Collection.
+`SLA::shop()->categories()` will return you `Query Builder`, without brackets `categories` will return Collection.
 
-Single product categories have `hasMany` relationship on method `products()`.
+Single product categories have `hasMany` relationships on method `products()`.
 
 ```php
 SLA::shop()->categories()->find($category_id)->products()
@@ -31,7 +31,7 @@ SLA::shop()->categories()->find($category_id)->products()
 
 
 # Product comments
-`SLA::shop()->comments()` will return you `Query Builder`, without brackets `comments` return Collection.
+`SLA::shop()->comments()` will return you `Query Builder`, without brackets `comments` will return Collection.
 
 Single comments have `belongsTo` relationship on method `product()`.
 
@@ -53,7 +53,7 @@ SLA::shop()->comments()->create([
 
 # Orders
 
-`SLA::shop()->orders()` will return you `Query Builder`, without brackets `orders` return Collection.
+`SLA::shop()->orders()` will return you `Query Builder`, without brackets `orders` will return Collection.
 
 Place order:
 
