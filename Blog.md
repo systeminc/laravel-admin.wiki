@@ -1,13 +1,13 @@
-You can access our package `Blog` instance simply typing build in `SLA` facade accelerator
+You can access our package `Blog` instance with `SLA::blog()`.
 
-It is so simple when you type `SLA::blog()->posts()` or `SLA::blog()->categories()` or `SLA::blog()->comments()` we will return you a `Query Builder`.
+i.e. `SLA::blog()->posts()` or `SLA::blog()->categories()` or `SLA::blog()->comments()` we will return you appropriate `Query Builder`.
 
-If you don't send brackets at the end of the method we are returning you a Collection.
+You can call a method to get `Query Builder`, or you can call a property to get a `Collection`.
 
 # Posts
 `SLA::blog()->posts()` you get `Query Builder` so you have a basic idea how it works.
 
-In case you writing a `Post` outside our panel, here is the list of available columns:
+In case you want to create a `Post` outside our admin panel, these are available columns:
 
 ```php
 SLA::blog()->posts()->create([
@@ -24,11 +24,11 @@ SLA::blog()->posts()->create([
 ]);
 ```
 
-Get all comments for single post
+Get all comments for single post:
 
 `SLA::blog()->posts()->find($post_id)->comments` return you a relationship `hasMany`.
 
-Get Category for single post
+Get Category for single post:
 
 `SLA::blog()->posts()->find($post_id)->categories` return you a relationship `belongsTo`.
 
@@ -37,9 +37,9 @@ Get Category for single post
 
 `SLA::blog()->comments()` you get `Query Builder` same as `SLA::blog()->posts()`
 
-Get post for single comment
+Get post for single comment:
 
-`SLA::blog()->comments()->find($comment_id)->article` return you a relationship `belongsTo`.
+`SLA::blog()->comments()->find($comment_id)->post` return you a relationship `belongsTo`.
 
 Write comment to post
 
