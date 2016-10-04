@@ -1,13 +1,13 @@
-Your can access our package `Blog` instance simple typing build in `SLA` facade accelerator
+You can access our package `Blog` instance simply typing build in `SLA` facade accelerator
 
-So simple when your type `SLA::blog()->posts()` or `SLA::blog()->categories()` or `SLA::blog()->comments()` we while return you a `Query Builder`.
+It is so simple when you type `SLA::blog()->posts()` or `SLA::blog()->categories()` or `SLA::blog()->comments()` we will return you a `Query Builder`.
 
-If you don't send brackets at the end of the method we while returning you Collection.
+If you don't send brackets at the end of the method we are returning you a Collection.
 
 # Posts
-`SLA::blog()->posts()` your get `Query Builder` so your have a basic idea how it work.
+`SLA::blog()->posts()` you get `Query Builder` so you have a basic idea how it works.
 
-In case your writing `Post` outside our panel here is the list available column:
+In case you writing a `Post` outside our panel, here is the list of available columns:
 
 ```php
 SLA::blog()->posts()->create([
@@ -35,7 +35,7 @@ Get Category for single post
 
 # Comments
 
-`SLA::blog()->comments()` your get `Query Builder` same as `SLA::blog()->posts()`
+`SLA::blog()->comments()` you get `Query Builder` same as `SLA::blog()->posts()`
 
 Get post for single comment
 
