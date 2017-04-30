@@ -31,10 +31,13 @@ Generate menu array from `Pages`, and output will be an array:
 # Elements
 
 Get all page elements
+
 `SLA::page()->find($page_id)->elements()` will return you a relationship `hasMany`.
 
 Get single element
+
 `SLA::element($element_key)`
 
 If echoed as a string, this will return content of the element. Same like 
+
 `SLA::element($element_key)->content`
