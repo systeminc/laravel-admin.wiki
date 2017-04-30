@@ -37,3 +37,5 @@ Get all page elements
 Get single element
 
 `SLA::element($element_key)`
+
+If cast as string, this will return content of the element. Same like `SLA::element($element_key)->content`
