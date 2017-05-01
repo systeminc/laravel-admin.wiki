@@ -1,15 +1,16 @@
 You could access our package `Page` instance with `SLA::page()`.
 
-i.e. `SLA::page()` we will return you appropriate `Query Builder`.
+```php
+SLA::page(); //this will return you appropriate Query Builder
+SLA::page($page); //this will return the Page Model, where `$page` can be page ID or page slug.
+```
 
 
-To generate nested menu from `Pages` use:
+```php
+SLA::page()->menu(); //generate nested menu from `Pages`
+```
 
-`SLA::page()->menu()`
-
-This will generate your HTML. 
-
-This is an example how you could style your menu:
+This will generate your HTML. You can style your menu like this:
 
 ```less
 .nav-list{
@@ -24,23 +25,17 @@ This is an example how you could style your menu:
 ```
 
 
-Generate menu array from `Pages`, and output will be an array:
-
-`SLA::page()->tree()`
+```php
+SLA::page()->tree(); //generates menu array from `Pages`
+```
 
 # Elements
 
-Get all page elements
-
-`SLA::page()->find($page_id)->elements()` will return you a relationship `hasMany`.
-
-Get single element
-
-`SLA::element($element_key)`
-
-If echoed as a string, this will return content of the element. Same like 
-
-`SLA::element($element_key)->content`
+```php
+SLA::page($page)->elements(); //returns you all page elements as relationship `hasMany`.
+SLA::element($element_key); //returns PageElement Model
+echo SLA::element($element_key); //returns content of the element, like SLA::element($element_key)->content
+```
 
 SEO meta implementation. `getMeta()` returns array of meta keys and it can be sent directly to blade template. Use `$title`, `$description` and `$keywords` variables in your blade layouts.
 
