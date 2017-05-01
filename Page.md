@@ -41,3 +41,9 @@ Get single element
 If echoed as a string, this will return content of the element. Same like 
 
 `SLA::element($element_key)->content`
+
+SEO meta implementation. `getMeta()` returns array of meta keys and it can be sent directly to blade template. Use `$title`, `$description` and `$keywords` variables in your blade layouts.
+
+```php
+return view('about', SLA::page('about')->getMeta());
+```
