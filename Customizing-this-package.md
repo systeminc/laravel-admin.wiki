@@ -32,6 +32,8 @@ Route::get("custom-entity/edit/{id}", "CustomEntityController@getEdit");
 			@endforeach
 		</ul>
 	</div>
+
 @stop
 ```
+
 Note that $elements are defined in your custom entity Controller. It can be literally anything you whant.
