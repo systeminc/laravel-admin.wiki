@@ -3,11 +3,12 @@ If you need your custom entities to be editable in this Admin panel, you can cre
 ## Add custom routes
 Create route file `routes/sla-routes.php` and put custom routes in it. It should lead to your custom entity  Controller.
 ```php
+// this will be under admin panel route group. 
+// i.e. administration/custom-entity
+
 Route::get("custom-entity", "CustomEntityController@getIndex");
 Route::get("custom-entity/new", "CustomEntityController@getNew");
 Route::get("custom-entity/edit/{id}", "CustomEntityController@getEdit");
-// this will be under admin panel route group. 
-// i.e. administration/custom-entity
 ```
 
 ## Extend your custom view files with Admin Panel layout
