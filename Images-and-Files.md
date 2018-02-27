@@ -9,7 +9,7 @@ To generate link to a file use:
 
 To generate an progressive image with specific dimensions use:
 
-`SLA::getFile($image, $width, $height)`
+`SLA::getImage($image, $width, $height)`
 
 You can use only width or height to resize the image to given dimension, keeping the aspect ratio of the image. If both are given, image will be fitted in that canvas, also preserving the aspect ratio.
 
